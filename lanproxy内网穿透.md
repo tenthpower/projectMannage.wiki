@@ -30,7 +30,12 @@ linux 上运行 sh报command not found.
 于是采用 cd 到bin/目录下 执行 sudo sh startup.sh
 报错： enexpected end of file
 原因是Linux下的文件结束符和Windows下的文件结束符不一样，于是将文件修改为unix格式
-然后启动成功
+然后启动成功，但发现访问地址访问不到。
+于是发现linux 上面没有安装jdk。
+下载jdk，yum install -y java-1.8.0-openjdk-devel.x86_64
+执行java -version 看是否安装成功
+重启sudo sh startup.sh
+ok.
 ```
 
 
