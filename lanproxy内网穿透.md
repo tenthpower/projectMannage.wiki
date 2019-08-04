@@ -25,6 +25,15 @@ config.admin.username=admin
 config.admin.password=admin
 ```
 服务端运行，如果是window则运行bin/startup.bat，如果是linux则运行bin/startup.sh
+```
+linux 上运行 sh报command not found.
+于是采用 cd 到bin/目录下 执行 sudo sh startup.sh
+报错： enexpected end of file
+原因是Linux下的文件结束符和Windows下的文件结束符不一样，于是将文件修改为unix格式
+然后启动成功
+```
+
+
 然后打开http://ip:8090/ ：会跳转到登陆页面
 ``` 详情配置：https://www.oschina.net/p/lanproxy  ```
 
