@@ -1,0 +1,1 @@
+docker run -d -p 9200:9200 --name="tensquare_elasticsearch" elasticsearch:5.6.8
